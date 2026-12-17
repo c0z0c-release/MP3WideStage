@@ -1,6 +1,6 @@
-# MP3 Wide Stage
+# WideStage
 
-MP3 음원의 스테레오 공간감을 확장하고, 음의 움직임을 시각화하는 음악 재생 프로그램입니다.
+음원의 스테레오 공간감을 확장하고, 음의 움직임을 시각화하는 음악 재생 프로그램입니다.
 
 ## 개요
 
@@ -36,17 +36,21 @@ MP3 음원의 스테레오 공간감을 확장하고, 음의 움직임을 시각
 
 ## 지원 형식
 
-- 음원: MP3(주 대상), WAV, FLAC, OGG
-- 태그와 앨범 이미지: MP3(ID3)
+- 음원: MP3, WAV, FLAC, OGG(Vorbis), M4A/AAC(ALAC 포함)
+  - Windows: WMA 추가 지원. Opus(.opus)는 지원하지 않음
+  - Android: Opus 추가 지원. WMA는 지원하지 않음(기기 디코더가 없음)
+  - M4A/AAC, WMA, Opus는 운영체제가 제공하는 디코더로 해독하므로 기기에 따라 재생되지 않는 파일이 있을 수 있음
+- 태그와 앨범 이미지: MP3(ID3), FLAC, OGG/Opus, M4A, WMA
 
 ## 배포 파일
 
 | 파일 | 용도 |
 |---|---|
-| mp3_wide_stage.exe | Windows 단일 실행 파일(설치 불필요, 자동 업그레이드 지원) |
-| mp3_wide_stage.msix | Microsoft Store 제출용 패키지 |
-| mp3_wide_stage.apk | Android 직접 설치용 |
-| mp3_wide_stage.aab | Google Play 제출용 번들 |
+| WideStage.exe | Windows 단일 실행 파일(설치 불필요, 자동 업그레이드 지원) |
+| mp3_wide_stage.exe | 위와 같은 파일(이전 이름). 1.0.x 설치본이 자동 업그레이드로 받는 용도라 계속 함께 배포 |
+| WideStage.msix | Microsoft Store 제출용 패키지 |
+| WideStage.apk | Android 직접 설치용 |
+| WideStage.aab | Google Play 제출용 번들 |
 
 ## 개인정보
 
