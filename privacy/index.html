@@ -27,12 +27,12 @@
 
 <section lang="ko">
   <h1>MP3 Wide Stage 개인정보처리방침</h1>
-  <p class="meta">시행일 2026-12-16 · 개발자 c0z0c.dev · 문의 <a href="mailto:c0z0c@hotmail.com">c0z0c@hotmail.com</a></p>
+  <p class="meta">시행일 2026-12-17 · 개발자 c0z0c.dev · 문의 <a href="mailto:c0z0c@hotmail.com">c0z0c@hotmail.com</a></p>
   <p>MP3 Wide Stage는 MP3 음원의 스테레오 공간감을 확장하고 음의 움직임을 시각화하는 음악 재생 프로그램입니다. 아래는 이 프로그램이 정보를 다루는 방식이며, Windows 단일 실행 파일(<code>mp3_wide_stage.exe</code>), Microsoft Store 버전, Android 버전(APK, Google Play)에 모두 적용됩니다.</p>
 
   <h2>1. 수집하는 정보</h2>
   <ul>
-    <li>개발자에게 전송하거나 수집하는 개인정보가 없습니다. 개발자가 운영하는 서버도 없습니다.</li>
+    <li>개발자에게 전송하거나 수집하는 개인정보가 없습니다. 개발자가 운영하는 서버도 없으며, 배포 파일은 GitHub Pages에서 제공합니다.</li>
     <li>광고, 사용 분석, 추적 도구를 사용하지 않습니다.</li>
     <li>회원 가입, 로그인, 계정 연동 기능이 없습니다.</li>
   </ul>
@@ -46,24 +46,27 @@
 
   <h2>3. 기기에 저장되는 정보</h2>
   <ul>
-    <li><b>설정</b> — 공간 효과 값, 볼륨, 시각화 품질, 화면 구성과 방향, 앨범 이미지 배경 사용 여부, 반복과 무작위 재생 설정을 저장합니다.</li>
+    <li><b>설정</b> — 공간 효과 값, 볼륨, 시각화 품질, 화면 구성과 방향, 앨범 이미지 배경 사용 여부, 반복과 무작위 재생 설정, 자동 업그레이드 설정(사용 여부, 확인 주기, 마지막 확인 시각)을 저장합니다.</li>
     <li><b>최근 항목</b> — 최근에 연 파일과 폴더의 경로를 최대 8건 저장합니다. 목록에서 &ldquo;기록 지우기&rdquo;로 삭제할 수 있습니다.</li>
     <li><b>저장 위치</b> — Windows는 <code>%APPDATA%\mp3_wide_stage\settings.json</code>입니다. Android 버전은 현재 설정을 파일로 저장하지 않으며, 실행하는 동안에만 유지합니다.</li>
     <li><b>로그</b> — 기본 실행에서는 로그 파일을 저장하지 않습니다. 진단 옵션으로 직접 지정한 경우에만 지정한 파일에 기록하며, 처리한 파일 경로가 포함될 수 있습니다.</li>
-    <li><b>임시 파일</b> — Windows 단일 실행 파일은 실행할 때 필요한 구성 파일을 임시 폴더에 풀고 종료할 때 정리합니다.</li>
+    <li><b>임시 파일</b> — Windows 단일 실행 파일은 실행할 때 필요한 구성 파일을 임시 폴더에 풀고 종료할 때 정리합니다. 업그레이드를 선택하면 내려받은 새 실행 파일도 임시 폴더에 잠시 보관합니다.</li>
   </ul>
   <p>위 정보는 모두 기기 안에만 있으며 개발자에게 전송되지 않습니다.</p>
 
   <h2>4. 네트워크 사용</h2>
   <ul>
-    <li>이 프로그램은 인터넷 통신을 하지 않습니다. 곡 정보 조회, 가사 조회, 새 버전 확인, 사용 통계 전송 기능이 없습니다.</li>
-    <li>Android 버전은 인터넷 접근 권한을 요청하지 않습니다.</li>
+    <li>음원 재생, 효과 처리, 태그와 앨범 이미지 표시는 모두 기기 안에서만 처리하며 인터넷을 사용하지 않습니다. 곡 정보 조회, 가사 조회, 사용 통계 전송 기능이 없습니다.</li>
+    <li><b>새 버전 확인(GitHub에서 받은 Windows 단일 실행 파일만)</b> — 시작한 뒤와 실행하는 동안 설정한 주기(기본 30일)마다 GitHub Pages(<code>c0z0c-release.github.io/MP3WideStage</code>)에서 배포 목록(<code>files.json</code>)을 받아 새 버전이 있는지 확인합니다. 새 버전이 있으면 알리고, 사용자가 &ldquo;업그레이드&rdquo;를 선택한 경우에만 같은 곳에서 새 실행 파일과 해시 파일을 내려받아 무결성을 확인한 뒤 현재 파일을 교체합니다.</li>
+    <li>요청에는 프로그램 이름과 버전(<code>mp3-wide-stage-updater/버전</code>)만 담고, 사용자 식별 정보, 음악 정보, 파일 경로는 담지 않습니다. 다만 일반적인 웹 접속과 같이 GitHub가 IP 주소 등 접속 기록을 처리할 수 있으며 이는 <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a>을 따릅니다.</li>
+    <li>이 확인은 설정 화면의 &ldquo;자동으로 새 버전 확인&rdquo;에서 언제든 끌 수 있으며 확인 주기(7, 30, 90일)도 바꿀 수 있습니다. 끈 뒤에는 어떤 요청도 보내지 않으며 &ldquo;지금 확인&rdquo;을 직접 눌렀을 때만 요청합니다.</li>
+    <li><b>Microsoft Store 버전, Android 버전(Google Play 포함)</b>에는 새 버전 확인이 없고 인터넷을 사용하지 않습니다. 업데이트는 각 스토어가 처리합니다. Android 버전은 인터넷 접근 권한을 요청하지 않습니다.</li>
     <li>음원 선택에는 운영체제의 기본 파일 선택 화면을 사용하며, 사용자가 선택한 항목에만 접근합니다.</li>
   </ul>
 
   <h2>5. 제3자 제공</h2>
   <ul>
-    <li>수집한 정보가 없으므로 제3자에게 제공하는 정보도 없습니다.</li>
+    <li>수집한 정보가 없으므로 제3자에게 제공하는 정보도 없습니다. 4항의 새 버전 확인에서 GitHub가 접속 기록을 처리할 수 있는 점은 예외로 합니다.</li>
     <li>Microsoft Store와 Google Play를 통해 설치한 경우, 설치와 업데이트에 관한 정보는 각 스토어의 개인정보 정책에 따라 해당 스토어가 처리합니다.</li>
   </ul>
 
@@ -82,7 +85,7 @@
   <h2>8. 방침 변경</h2>
   <ul>
     <li>내용이 바뀌면 이 페이지에 시행일과 함께 게시합니다.</li>
-    <li>향후 인터넷 연동 기능을 추가하는 경우, 해당 기능을 제공하기 전에 이 방침에 전송 정보와 목적을 먼저 반영합니다.</li>
+    <li>이후 인터넷을 사용하는 기능을 추가하는 경우, 해당 기능을 제공하기 전에 이 방침에 전송 정보와 목적을 먼저 반영합니다.</li>
   </ul>
 
   <h2>9. 문의</h2>
@@ -95,12 +98,12 @@
 
 <section lang="en">
   <h1>MP3 Wide Stage Privacy Policy</h1>
-  <p class="meta">Effective 2026-12-16 · Developer c0z0c.dev · Contact <a href="mailto:c0z0c@hotmail.com">c0z0c@hotmail.com</a></p>
+  <p class="meta">Effective 2026-12-17 · Developer c0z0c.dev · Contact <a href="mailto:c0z0c@hotmail.com">c0z0c@hotmail.com</a></p>
   <p>MP3 Wide Stage is a music player that widens the stereo image of MP3 audio and visualizes the sound. This page explains how it handles information, and applies to the Windows standalone executable (<code>mp3_wide_stage.exe</code>), the Microsoft Store version and the Android version (APK, Google Play).</p>
 
   <h2>1. Information we collect</h2>
   <ul>
-    <li>The program does not collect or send any personal information to the developer. The developer runs no servers for it.</li>
+    <li>The program does not collect or send any personal information to the developer. The developer runs no servers for it; release files are served from GitHub Pages.</li>
     <li>The program uses no advertising, analytics or tracking tools.</li>
     <li>There is no sign-up, login or account linking.</li>
   </ul>
@@ -114,24 +117,27 @@
 
   <h2>3. Information stored on your device</h2>
   <ul>
-    <li><b>Settings</b> — spatial effect values, volume, visualization quality, layout and orientation, whether the album image is used as background, and repeat and shuffle settings.</li>
+    <li><b>Settings</b> — spatial effect values, volume, visualization quality, layout and orientation, whether the album image is used as background, repeat and shuffle settings, and automatic-upgrade settings (on/off, interval, time of last check).</li>
     <li><b>Recent items</b> — the paths of up to 8 recently opened files and folders. You can remove them with &ldquo;Clear history&rdquo; in the open menu.</li>
     <li><b>Location</b> — on Windows, <code>%APPDATA%\mp3_wide_stage\settings.json</code>. The Android version currently does not save settings to a file and keeps them only while the app is running.</li>
     <li><b>Logs</b> — a normal run writes no log file. Only when you specify a diagnostic option yourself does it write to the file you name, and that log may contain the paths of files that were played.</li>
-    <li><b>Temporary files</b> — the Windows standalone executable unpacks the files it needs into a temporary folder when it starts and removes them when it exits.</li>
+    <li><b>Temporary files</b> — the Windows standalone executable unpacks the files it needs into a temporary folder when it starts and removes them when it exits. If you choose to upgrade, the downloaded new executable is also kept there briefly.</li>
   </ul>
   <p>All of this stays on your device and is never sent to the developer.</p>
 
   <h2>4. Network use</h2>
   <ul>
-    <li>The program makes no internet connections. It has no song-info lookup, lyrics lookup, update check or usage statistics.</li>
-    <li>The Android version does not request the internet permission.</li>
+    <li>Playback, effect processing, and the display of tags and album images are done entirely on your device and do not use the internet. There is no song-info lookup, lyrics lookup or usage statistics.</li>
+    <li><b>Update check (Windows standalone executable downloaded from GitHub only)</b> — after start-up and, while the program keeps running, at the interval you set (30 days by default), the program reads the release list (<code>files.json</code>) from GitHub Pages (<code>c0z0c-release.github.io/MP3WideStage</code>) to see whether a new version exists. If one exists it tells you, and only if you choose &ldquo;Upgrade&rdquo; does it download the new executable and its hash file from the same place, verify integrity, and replace the current file.</li>
+    <li>The request contains only the program name and version (<code>mp3-wide-stage-updater/version</code>); it contains no user-identifying information, music information or file paths. As with any web request, however, GitHub may process connection records such as the IP address, under the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</li>
+    <li>You can turn this check off at any time with &ldquo;Check for new versions automatically&rdquo; in Settings, and change the interval (7, 30 or 90 days). Once off, no request is sent except when you press &ldquo;Check now&rdquo; yourself.</li>
+    <li>The <b>Microsoft Store version and the Android version (including Google Play)</b> have no update check and do not use the internet; each store handles updates. The Android version does not request the internet permission.</li>
     <li>Audio files are chosen with the operating system's standard file picker, and the program accesses only the items you select.</li>
   </ul>
 
   <h2>5. Sharing with third parties</h2>
   <ul>
-    <li>Because no information is collected, none is shared with third parties.</li>
+    <li>Because no information is collected, none is shared with third parties, except that GitHub may process connection records during the update check described in section 4.</li>
     <li>If you install through the Microsoft Store or Google Play, information about installation and updates is handled by that store under its own privacy policy.</li>
   </ul>
 
@@ -150,7 +156,7 @@
   <h2>8. Changes</h2>
   <ul>
     <li>If this policy changes, the new version and its effective date will be posted on this page.</li>
-    <li>If internet features are added in the future, this policy will describe the information sent and its purpose before such features are offered.</li>
+    <li>If further internet features are added, this policy will describe the information sent and its purpose before they are offered.</li>
   </ul>
 
   <h2>9. Contact</h2>

@@ -43,7 +43,7 @@ MP3 음원의 스테레오 공간감을 확장하고, 음의 움직임을 시각
 
 | 파일 | 용도 |
 |---|---|
-| mp3_wide_stage.exe | Windows 단일 실행 파일(설치 불필요) |
+| mp3_wide_stage.exe | Windows 단일 실행 파일(설치 불필요, 자동 업그레이드 지원) |
 | mp3_wide_stage.msix | Microsoft Store 제출용 패키지 |
 | mp3_wide_stage.apk | Android 직접 설치용 |
 | mp3_wide_stage.aab | Google Play 제출용 번들 |
@@ -51,7 +51,8 @@ MP3 음원의 스테레오 공간감을 확장하고, 음의 움직임을 시각
 ## 개인정보
 
 - 음원 파일과 재생 기록은 사용 중인 기기 안에서만 처리
-- 외부 서버로 전송하는 정보 없음
+- 외부로 전송하는 개인정보 없음
+- Windows 단일 실행 파일은 설정한 주기(기본 30일)마다 새 버전 여부만 확인하며, 설정에서 끌 수 있음
 
 ## 문의
 
